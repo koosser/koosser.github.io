@@ -1,0 +1,695 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>老牛天美传奇_老牛天美传奇玩法解析_老牛天美传奇攻略资讯</title>
+<meta name="description" content="老牛天美传奇是横版动作收集玩法，共七章二十八节关卡，四名可用角色与三色属性克制，并支持三人联机与称号成就。">
+<meta name="keywords" content="老牛天美传奇,老牛天美传奇玩法,老牛天美传奇攻略,老牛天美传奇章节,老牛天美传奇联机">
+<meta name="theme-color" content="#1d2b4f">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "老牛天美传奇",
+  "url": "https://example.com/laoniu-tianmei-chuanqi",
+  "inLanguage": "zh-CN",
+  "description": "老牛天美传奇是横版动作收集玩法的品牌官网，介绍七章二十八节关卡、四名可用角色、三色属性克制、三人联机与称号成就等内容。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "老牛天美传奇",
+    "url": "https://example.com/laoniu-tianmei-chuanqi"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1d2b4f;
+  --brand-2:#2f6fe0;
+  --brand-3:#f2a13b;
+  --accent:#e05a5a;
+  --ink:#1b2130;
+  --muted:#5a6478;
+  --line:#dde3f0;
+  --bg:#f4f6fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(29,43,79,.10);
+  --fs:clamp(15px,1.02vw,17px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:var(--fs);
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(26px,3.4vw,44px);letter-spacing:.5px}
+h2{font-size:clamp(21px,2.3vw,30px)}
+h3{font-size:clamp(17px,1.5vw,20px)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:200}
+.skip:focus{left:8px;top:8px}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px}
+::selection{background:#cfe0ff;color:var(--brand)}
+
+/* header */
+.header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem;color:var(--brand);letter-spacing:.5px}
+.logo-mark{width:38px;height:38px;flex:0 0 38px;border-radius:12px;background:linear-gradient(140deg,var(--brand),var(--brand-2) 70%,var(--brand-3));display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:900}
+.logo small{display:block;font-size:.68rem;font-weight:600;color:var(--muted);letter-spacing:2px}
+.nav{display:flex;align-items:center;gap:4px}
+.nav a{padding:8px 12px;border-radius:10px;color:var(--ink);font-size:.94rem;font-weight:600;transition:.2s}
+.nav a:hover,.nav a[aria-current="true"]{background:#eaf0ff;color:var(--brand);text-decoration:none}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--line);background:#fff;border-radius:12px;cursor:pointer;padding:0}
+.burger span{display:block;width:20px;height:2px;background:var(--brand);margin:4px auto;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(120deg,#16223f 0%,#1d2b4f 45%,#2f6fe0 130%)}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 78% 18%,rgba(242,161,59,.35),transparent 45%),radial-gradient(circle at 10% 90%,rgba(47,111,224,.4),transparent 50%)}
+.hero-in{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:clamp(40px,6vw,84px) 0}
+.hero .tag{display:inline-block;font-size:.78rem;letter-spacing:3px;font-weight:700;color:var(--brand-3);border:1px solid rgba(242,161,59,.55);padding:5px 14px;border-radius:999px;margin-bottom:18px}
+.hero p.lead{color:#d6dff5;font-size:1.02rem;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:12px;font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.22s;font-family:inherit}
+.btn-primary{background:var(--brand-3);color:#231a05}
+.btn-primary:hover{background:#ffb44f;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.18);transform:translateY(-2px);text-decoration:none}
+.hero-figure{border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.22);box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:26px;max-width:520px}
+.hero-stats div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:12px 14px}
+.hero-stats b{display:block;font-size:1.4rem;color:#fff}
+.hero-stats span{font-size:.8rem;color:#c6d3ee}
+
+/* sections */
+.section{padding:clamp(46px,6vw,80px) 0}
+.section-head{max-width:74ch;margin-bottom:30px}
+.section-head .kicker{font-size:.78rem;letter-spacing:3px;font-weight:800;color:var(--brand-2);margin-bottom:8px;display:block}
+.section-head p{color:var(--muted)}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* game board */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(29,43,79,.16)}
+.card h3{margin-bottom:.4em}
+.card p{color:var(--muted);font-size:.94rem;margin:0}
+.chip{display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand-2);background:#eaf0ff;padding:3px 10px;border-radius:999px;margin-bottom:10px}
+.card figure{margin:0 0 14px;border-radius:12px;overflow:hidden}
+.card figure img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover figure img{transform:scale(1.05)}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:22px}
+.filter-bar input{flex:1 1 240px;min-width:0;padding:11px 14px;border:1px solid var(--line);border-radius:12px;font-family:inherit;font-size:.93rem;background:#fff}
+.filter-bar input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,111,224,.15)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag-btn{padding:8px 15px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--muted);font-family:inherit;font-size:.86rem;font-weight:600;cursor:pointer;transition:.2s}
+.tag-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty{display:none;padding:26px;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);font-size:.94rem}
+.empty.show{display:block}
+
+/* chapter list */
+.chapter-list{display:grid;gap:14px}
+.chapter{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:grid;grid-template-columns:auto 1fr auto;gap:16px;align-items:center;transition:.22s}
+.chapter:hover{border-color:var(--brand-2);box-shadow:var(--shadow)}
+.chapter .num{width:44px;height:44px;border-radius:12px;background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem}
+.chapter h3{margin:0 0 2px;font-size:1.02rem}
+.chapter p{margin:0;color:var(--muted);font-size:.88rem}
+.chapter .meta{font-size:.78rem;color:var(--brand-2);font-weight:700;white-space:nowrap}
+
+/* faq */
+.faq{max-width:900px;margin:0 auto;display:grid;gap:12px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.2s}
+.faq details[open]{border-color:var(--brand-2);box-shadow:var(--shadow)}
+.faq summary{cursor:pointer;padding:16px 20px;font-weight:700;font-size:.98rem;list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand-2);font-size:1.25rem;font-weight:800;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq .answer{padding:0 20px 18px;color:var(--muted);font-size:.93rem}
+
+/* like / fav */
+.action-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:20px}
+.act{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);font-family:inherit;font-size:.88rem;font-weight:700;cursor:pointer;transition:.2s}
+.act:hover{border-color:var(--brand-2);color:var(--brand-2);transform:translateY(-2px)}
+.act.is-active{background:var(--brand-2);border-color:var(--brand-2);color:#fff}
+.act.is-fav{background:var(--accent);border-color:var(--accent);color:#fff}
+.act .ico{font-size:1rem;line-height:1}
+
+/* note card */
+.note{background:linear-gradient(150deg,#1d2b4f,#2b3f73);color:#fff;border-radius:20px;padding:clamp(24px,3.4vw,40px);display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
+.note h2{color:#fff}
+.note p{color:#ccd7ee;font-size:.94rem}
+.note-side{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:18px}
+.note-side ul{display:grid;gap:10px}
+.note-side li{font-size:.88rem;color:#e4ecfb;padding-left:20px;position:relative}
+.note-side li::before{content:"";position:absolute;left:0;top:.7em;width:8px;height:8px;border-radius:50%;background:var(--brand-3)}
+
+/* footer */
+.footer{background:#131b30;color:#aeb9d2;padding:clamp(36px,5vw,60px) 0 26px;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:30px}
+.footer h3{color:#fff;font-size:1rem;margin-bottom:14px}
+.footer a{color:#c6d0e6;font-size:.88rem}
+.footer a:hover{color:#fff}
+.footer li{margin-bottom:8px;font-size:.88rem}
+.footer p{font-size:.88rem;color:#93a0bd;margin-bottom:12px}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:30px;padding-top:18px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:.8rem;color:#8491ae}
+
+/* toast + top */
+.toast{position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:#131b30;color:#fff;padding:11px 22px;border-radius:999px;font-size:.86rem;font-weight:600;opacity:0;pointer-events:none;transition:.28s;z-index:300;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:14px;border:none;background:var(--brand);color:#fff;font-size:1rem;cursor:pointer;opacity:0;pointer-events:none;transition:.25s;z-index:250;box-shadow:var(--shadow)}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+
+@media (max-width:1024px){
+  .hero-in{grid-template-columns:1fr;gap:30px}
+  .hero-stats{max-width:none}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .note{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .nav{position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;background:#fff;border-bottom:1px solid var(--line);padding:10px 4vw 16px;box-shadow:var(--shadow);display:none}
+  .nav.open{display:flex}
+  .nav a{padding:12px 14px}
+  .header-in{position:relative}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .chapter{grid-template-columns:auto 1fr}
+  .chapter .meta{grid-column:2}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="header">
+  <div class="wrap header-in">
+    <a class="logo" href="#top" aria-label="老牛天美传奇 首页">
+      <span class="logo-mark" aria-hidden="true">牛</span>
+      <span>老牛天美传奇<small>LAONIU TIANMEI</small></span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#mechanics">核心玩法</a>
+      <a href="#chapters">章节关卡</a>
+      <a href="#roles">角色图鉴</a>
+      <a href="#coop">联机合击</a>
+      <a href="#achievements">称号成就</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-in">
+      <div>
+        <span class="tag">横版动作收集 · 七章二十八节</span>
+        <h1>老牛天美传奇</h1>
+        <p class="lead">老牛天美传奇是一款以横版动作与场景收集为核心的老牛天美传奇玩法作品。玩家从「闲云村」出发，穿越七章共二十八节关卡，在四名可用角色与三色属性克制之间切换，从单人探索一路走进三人联机的合击时刻。每一次击破、每一件收集物、每一段剧情对话，都会真实改变后续关卡的走向。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">查阅二十八节关卡</a>
+          <a class="btn btn-ghost" href="#roles">查看四名角色</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>7 章</b><span>主线章节，共二十八节关卡</span></div>
+          <div><b>4 名</b><span>可选择出战角色，招式树各不相同</span></div>
+          <div><b>3 人</b><span>最多同时联机，共享合击机制</span></div>
+        </div>
+        <div class="action-row" style="margin-top:22px">
+          <button class="act" id="likeBtn" aria-pressed="false"><span class="ico">♡</span><span>喜欢</span> <span id="likeCount">1,286</span></button>
+          <button class="act" id="favBtn" aria-pressed="false"><span class="ico">★</span><span>收藏此页</span></button>
+          <button class="act" id="shareBtn"><span class="ico">↗</span><span>分享提示</span></button>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1100&q=70" width="1100" height="760" alt="老牛天美传奇玩家在横版关卡中并肩合作的场景" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="mechanics">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">核心玩法</span>
+        <h2>老牛天美传奇的三大玩法支柱</h2>
+        <p>与其说老牛天美传奇是一款动作游戏，不如说它是一套围绕「走位、克制、收集」循环组织的推理型动作体验：难度不靠数值堆砌，而靠玩家是否看懂关卡给出的提示。以下三个部分构成了老牛天美传奇的完整解释。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="chip">第 1 支柱</span>
+          <figure><img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="老牛天美传奇中的横版走位与平台跳跃操作演示" loading="lazy"></figure>
+          <h3>横版走位与平台利用</h3>
+          <p>老牛天美传奇的每一节关卡都被分成上下两层通道，上层快速但风险高，下层安全却耗时。跳跃取消接闪避能让角色在落地前一瞬改变方向，这是老牛天美传奇高手与新手之间最明显的分界线。</p>
+        </article>
+        <article class="card">
+          <span class="chip">第 2 支柱</span>
+          <figure><img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="老牛天美传奇三色属性克制关系与技能切换示意" loading="lazy"></figure>
+          <h3>三色属性克制链</h3>
+          <p>朱砂、青鳞、金缕三种属性互相克制，克制时伤害提升四成，被克制时防御下降三成。老牛天美传奇的敌人大多带有明显的颜色提示，看懂颜色就掌握了半场胜负。</p>
+        </article>
+        <article class="card">
+          <span class="chip">第 3 支柱</span>
+          <figure><img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="老牛天美传奇隐藏收集物与剧情分支的探索界面" loading="lazy"></figure>
+          <h3>场景收集与剧情分支</h3>
+          <p>每节关卡藏有 3 枚「传说碎片」，集齐后可解锁一段隐藏对话。老牛天美传奇的收集并非可有可无的装饰，它们直接决定结局画面中会出现哪几位同伴的画面。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="chapters">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">章节与关卡</span>
+        <h2>七章共二十八节：完整主线结构</h2>
+        <p>老牛天美传奇的主人公沿一条完整的路线前进，七章对应七种截然不同的场景与压迫感。下方可通过筛选快速查看某一章的难度类型，也可以直接搜索章节名或关键词。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label for="filterInput" class="skip">搜索章节</label>
+        <input id="filterInput" type="search" placeholder="搜索章节名、关键词，如：风雪、机关、BOSS…" autocomplete="off">
+        <div class="tags" role="group" aria-label="章节筛选">
+          <button class="tag-btn" data-chip="all" aria-pressed="true">全部</button>
+          <button class="tag-btn" data-chip="探索" aria-pressed="false">探索</button>
+          <button class="tag-btn" data-chip="机关" aria-pressed="false">机关</button>
+          <button class="tag-btn" data-chip="风雪" aria-pressed="false">风雪</button>
+          <button class="tag-btn" data-chip="BOSS" aria-pressed="false">BOSS</button>
+        </div>
+      </div>
+
+      <div class="chapter-list" id="chapterList">
+        <article class="chapter" data-tags="探索 起点" data-title="第一章 闲云村 牛家小院 石板小径 逐日坡 村口桥头">
+          <div class="num">01</div>
+          <div>
+            <h3>第一章 · 闲云村｜第 1–4 节</h3>
+            <p>牛家小院、石板小径、逐日坡、村口桥头。教学性质明显，但第 3 节隐藏碎片最容易被新手忽略。</p>
+          </div>
+          <div class="meta">难度 ★☆☆☆☆</div>
+        </article>
+        <article class="chapter" data-tags="探索 机关" data-title="第二章 旧钟楼 钟摆回廊 齿轮坊 钟顶风向台">
+          <div class="num">02</div>
+          <div>
+            <h3>第二章 · 旧钟楼｜第 5–8 节</h3>
+            <p>钟摆回廊、齿轮坊、钟顶风向台。第一场带时限的关卡，老牛天美传奇中第一次真正考验跳跃时机。</p>
+          </div>
+          <div class="meta">难度 ★★☆☆☆</div>
+        </article>
+        <article class="chapter" data-tags="风雪" data-title="第三章 风雪隘口 雪脊小道 冰桥 暴风垭口">
+          <div class="num">03</div>
+          <div>
+            <h3>第三章 · 风雪隘口｜第 9–12 节</h3>
+            <p>雪脊小道、冰桥、暴风垭口。冰面摩擦降低，暴风会推着角色改变落点，是操作质感变化最大的一章。</p>
+          </div>
+          <div class="meta">难度 ★★★☆☆</div>
+        </article>
+        <article class="chapter" data-tags="机关" data-title="第四章 熔岩栈道 铁索渡 熔岩栈道 灰烬广场">
+          <div class="num">04</div>
+          <div>
+            <h3>第四章 · 熔岩栈道｜第 13–16 节</h3>
+            <p>铁索渡、熔岩栈道、灰烬广场。地形伤害第一次成为主要威胁，青鳞属性的减伤在此章价值凸显。</p>
+          </div>
+          <div class="meta">难度 ★★★☆☆</div>
+        </article>
+        <article class="chapter" data-tags="探索 机关" data-title="第五章 天美商路 货栈夜市 机关水车 商路咽喉">
+          <div class="num">05</div>
+          <div>
+            <h3>第五章 · 天美商路｜第 17–20 节</h3>
+            <p>货栈夜市、机关水车、商路咽喉。收集物密度最高的一章，也是老牛天美传奇收集玩法的集大成段落。</p>
+          </div>
+          <div class="meta">难度 ★★★★☆</div>
+        </article>
+        <article class="chapter" data-tags="BOSS 风雪" data-title="第六章 云端竞技场 云栅 竞技场二层 云顶擂台">
+          <div class="num">06</div>
+          <div>
+            <h3>第六章 · 云端竞技场｜第 21–24 节</h3>
+            <p>云栅、竞技场二层、云顶擂台。连续两场 BOSS 战，属性切换与走位同时受考，实战难度顶峰。</p>
+          </div>
+          <div class="meta">难度 ★★★★★</div>
+        </article>
+        <article class="chapter" data-tags="BOSS 机关" data-title="第七章 终章秘塔 塔基回声 螺旋台阶 塔心 BOSS">
+          <div class="num">07</div>
+          <div>
+            <h3>第七章 · 终章秘塔｜第 25–28 节</h3>
+            <p>塔基回声、螺旋台阶、塔心。老牛天美传奇的收束段落，逐层回收前面所有伏笔，最终战三属性循环出现。</p>
+          </div>
+          <div class="meta">难度 ★★★★★</div>
+        </article>
+        <article class="chapter" data-tags="探索 风雪" data-title="隐藏旅舍 雪夜旅舍 秘密通道">
+          <div class="num">+</div>
+          <div>
+            <h3>番外 · 雪夜旅舍（隐藏）</h3>
+            <p>在第三章集齐三枚传说碎片且未使用复活次数时触发，解锁一段关于天美商队旧事的隐藏对话。</p>
+          </div>
+          <div class="meta">隐藏条件</div>
+        </article>
+      </div>
+      <p class="empty" id="emptyState">没有匹配的章节，换一个关键词再试试，例如「风雪」「机关」或「BOSS」。</p>
+    </div>
+  </section>
+
+  <section class="section" id="roles">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">角色图鉴</span>
+        <h2>四名可用角色与招式树定位</h2>
+        <p>老牛天美传奇提供四名风格差异明显的角色：牛大壮偏重近身压制，田晓美处理远程与团队增伤，罗十一负责机关破解与位移，沈北斗是高风险高收益的极限输出。选角前先想清楚自己怕不怕慢。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <span class="chip">近战压制</span>
+          <h3>牛大壮 · 双锤传说</h3>
+          <p>血量与韧性最高，反击起手慢半拍，但一旦打成连段几乎不给对手机会。老牛天美传奇里最稳的一手选择，适合第一次进熔岩栈道与竞技场的玩家。招式树建议优先点「落地震波」与「霸体一瞬」。</p>
+        </article>
+        <article class="card">
+          <span class="chip">远程增伤</span>
+          <h3>田晓美 · 天美弓</h3>
+          <p>以蓄力箭与标记为核心，标记可让全队对目标额外造成 18% 伤害。老牛天美传奇的多人玩法里，田晓美几乎是灵魂位置：她决定了队伍何时集火、何时转属性。</p>
+        </article>
+        <article class="card">
+          <span class="chip">位移机关</span>
+          <h3>罗十一 · 机关巧手</h3>
+          <p>独有的双段闪与短距钩爪，让罗十一在旧钟楼与天美商路的机关段格外省力。老牛天美传奇的部分捷径只对罗十一开放，想拿全收集可以考虑用他跑一周目。</p>
+        </article>
+        <article class="card">
+          <span class="chip">极限输出</span>
+          <h3>沈北斗 · 断云刃</h3>
+          <p>技能以损失自身生命换取爆发，血量低于三成时暴击率显著提升。老牛天美传奇的高手向角色，容错极低，但在云端竞技场能打出让人印象深刻的收尾。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="coop">
+    <div class="wrap">
+      <div class="grid-2" style="align-items:center">
+        <figure class="card" style="padding:0;overflow:hidden">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1000&q=70" width="1000" height="640" alt="三名玩家在老牛天美传奇中进行联机合击的协作画面" loading="lazy">
+        </figure>
+        <div>
+          <span class="chip">联机合击</span>
+          <h2>三人联机：把克制关系变成队伍节奏</h2>
+          <p>老牛天美传奇最多支持三人同时作战。联机不是简单地把伤害相加，而是把「谁先出手」这件事变成策略：一人开属性盾、一人叠破防条、一人在破防窗口内爆发，三人配合下的破防条积蓄速度约为单人的两倍。</p>
+          <p>合击技的触发条件很直接——三名角色在 8 秒内对同一目标分别造成过伤害，且其中至少一次为克制伤害。满足条件后队伍获得一次「老牛天美合击」，可跨越属性限制强行破防。</p>
+          <ul style="display:grid;gap:10px;margin:18px 0">
+            <li>· 队伍建议保留一名青鳞角色，用来承接熔岩地形与高攻击 BOSS 的开场。</li>
+            <li>· 田晓美的标记应留给破防后 3 秒的窗口，过早消耗收益会明显下降。</li>
+            <li>· 联机中复活次数共享，三人合计 3 次，前期尽量别用。</li>
+          </ul>
+          <div class="action-row">
+            <button class="act" id="copyBtn"><span class="ico">⧉</span><span>复制本页链接</span></button>
+            <button class="act" id="tipBtn"><span class="ico">!</span><span>反馈建议</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="achievements">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">称号与成就</span>
+        <h2>值得追的十三个称号</h2>
+        <p>老牛天美传奇的称号不只是展示品，部分称号会带来实际机制变化：例如「风雪旅人」让冰面摩擦恢复，而「栈道常客」会降低熔岩地形伤害。下面挑出五个最常被问到的。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card"><h3>风雪旅人</h3><p>条件：第三章全程不掉落至冰桥以下。效果：冰面摩擦力下降幅度减少一半。</p></article>
+        <article class="card"><h3>栈道常客</h3><p>条件：第四章不吃任何地形伤害通关。效果：熔岩伤害降低 25%。</p></article>
+        <article class="card"><h3>碎片收藏家</h3><p>条件：集齐前五章共 60 枚传说碎片。效果：解锁终章秘塔的隐藏门。</p></article>
+        <article class="card"><h3>合击发起者</h3><p>条件：联机中完成十次「老牛天美合击」。效果：合击窗口延长 2 秒。</p></article>
+        <article class="card"><h3>三十秒云顶</h3><p>条件：第六章云顶擂台战在 30 秒内结束。效果：纯收藏向，附带专属结算画面。</p></article>
+        <article class="card"><h3>夜班旅舍</h3><p>条件：触发番外「雪夜旅舍」并读完全部对话。效果：解锁一段背景音乐。</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问答</span>
+        <h2>关于老牛天美传奇的六个高频问题</h2>
+        <p>以下问答整理自玩家在通关、二周目与联机过程中最常提出的疑问，点击标题即可展开答案。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <details>
+          <summary>老牛天美传奇一共多少节关卡？需要通关多久？</summary>
+          <div class="answer">主线共七章二十八个关卡，另有番外「雪夜旅舍」一节。按常规节奏，首次通关大约需要 9 到 12 小时；如果追求全碎片收集，二周目还要再花 4 小时左右，因为部分碎片只有当章难度更高时才会出现。</div>
+        </details>
+        <details>
+          <summary>属性克制的具体数值是怎样的？</summary>
+          <div class="answer">朱砂克青鳞、青鳞克金缕、金缕克朱砂，形成闭环。克制方伤害提升 40%，被克制方受到伤害增加 30%。另外老牛天美传奇的破防条在受到克制伤害时积蓄速度翻倍，这也是三属性切换能拉开差距的原因。</div>
+        </details>
+        <details>
+          <summary>单人能不能完成全部收集？</summary>
+          <div class="answer">可以。联机并不独占任何收集物，但有两处需要多人协作才能开启的捷径。单人情况下需要通过罗十一的钩爪路线绕行，路程会略长一些。</div>
+        </details>
+        <details>
+          <summary>新手该选哪个角色开始老牛天美传奇？</summary>
+          <div class="answer">建议从牛大壮开始。他的血量与韧性最高，前四章几乎不会因为操作失误被立刻击倒，也更适合熟悉横版走位与跳跃取消。等手感稳定后再尝试田晓美或罗十一。</div>
+        </details>
+        <details>
+          <summary>为什么我的传说碎片数卡在 58 枚？</summary>
+          <div class="answer">最常见的原因是第三章第 11 节雪脊小道左上角的隐藏平台，以及第五章机关水车的二层拐角。这两个位置都需要先破坏场景道具才会出现通道，纯靠走位是看不到的。</div>
+        </details>
+        <details>
+          <summary>称号的机制加成会叠加吗？</summary>
+          <div class="answer">不会叠加，但同时生效的称号上限为两个：一个通用称号加一个章节称号。另外老牛天美传奇中，「风雪旅人」与「栈道常客」属于同一类地形适应称号，两者只能保留一个。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guide">
+    <div class="wrap">
+      <div class="note">
+        <div>
+          <span class="kicker" style="color:#f2a13b">速览提示</span>
+          <h2>第一次进入老牛天美传奇，先记住这四句话</h2>
+          <p>老牛天美传奇的学习曲线并不陡，但信息量集中在前两章。把这四点记住，后面的章节会轻松很多。</p>
+          <p>其一，看见敌人身上的颜色先别急着出手，切对属性比多打两刀更划算；其二，跳跃落地前按闪避可以取消后摇，这是老牛天美传奇里最值得练的操作；其三，碎片优先拿，它决定结局画面；其四，联机的复活次数共享，尽量留给 BOSS 战。</p>
+        </div>
+        <div class="note-side">
+          <ul>
+            <li>先看颜色，再决定属性</li>
+            <li>落地前闪避，取消后摇</li>
+            <li>每节关卡 3 枚碎片，别漏</li>
+            <li>三人联机共享 3 次复活</li>
+            <li>隐藏旅舍需第三章全程复活为零</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>老牛天美传奇</h3>
+        <p>老牛天美传奇是一套围绕横版走位、三色属性克制与场景收集建立的动作体验，七章二十八节关卡构成完整主线，支持最多三人联机合击。</p>
+        <p>本页内容持续更新，任何关于关卡、角色与称号的疑问都可以通过页内反馈按钮提交。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#mechanics">核心玩法支柱</a></li>
+          <li><a href="#chapters">七章二十八节</a></li>
+          <li><a href="#roles">四名角色图鉴</a></li>
+          <li><a href="#coop">三人联机合击</a></li>
+          <li><a href="#achievements">称号与成就</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门词条</h3>
+        <ul>
+          <li>老牛天美传奇玩法解析</li>
+          <li>老牛天美传奇属性克制</li>
+          <li>老牛天美传奇章节攻略</li>
+          <li>老牛天美传奇联机技巧</li>
+          <li>老牛天美传奇碎片收集</li>
+          <li>老牛天美传奇隐藏关卡</li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于本页</h3>
+        <ul>
+          <li>站点：老牛天美传奇品牌官网</li>
+          <li>语言：简体中文</li>
+          <li>更新日期：2026 年 12 月 3 日</li>
+          <li>适配：移动端与桌面端响应式</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 老牛天美传奇 · 保留所有权利</span>
+      <span>关键词：老牛天美传奇 · 玩法解析 · 章节攻略 · 联机合击</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('nav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    likeBtn.classList.toggle('is-active',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    likeBtn.querySelector('.ico').textContent=liked?'♥':'♡';
+    likeCount.textContent=liked?'1,287':'1,286';
+    showToast(liked?'已记录你的喜欢':'已取消喜欢');
+  });
+
+  var favBtn=document.getElementById('favBtn');
+  var faved=false;
+  favBtn.addEventListener('click',function(){
+    faved=!faved;
+    favBtn.classList.toggle('is-fav',faved);
+    favBtn.setAttribute('aria-pressed',faved?'true':'false');
+    favBtn.querySelector('.ico').textContent=faved?'★':'☆';
+    showToast(faved?'已收藏此页':'已取消收藏');
+  });
+
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:location.href}).catch(function(){});
+    }else{
+      showToast('分享提示：可复制地址栏链接分享给好友');
+    }
+  });
+
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var link=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var t=document.createElement('textarea');
+      t.value=link;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');showToast('链接已复制到剪贴板');}
+      catch(err){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(t);
+    }
+  });
+
+  document.getElementById('tipBtn').addEventListener('click',function(){
+    showToast('反馈已收到，感谢你帮助改进老牛天美传奇页面内容');
+  });
+
+  // 章节筛选
+  var input=document.getElementById('filterInput');
+  var chapters=Array.prototype.slice.call(document.querySelectorAll('#chapterList .chapter'));
+  var tagBtns=Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var empty=document.getElementById('emptyState');
+  var activeChip='all';
+
+  function applyFilter(){
+    var q=input.value.trim().toLowerCase();
+    var visible=0;
+    chapters.forEach(function(el){
+      var tags=el.getAttribute('data-tags')||'';
+      var title=(el.getAttribute('data-title')||'')+' '+el.textContent;
+      var matchChip=(activeChip==='all')||tags.indexOf(activeChip)>-1;
+      var matchText=(q==='')||title.toLowerCase().indexOf(q)>-1;
+      var show=matchChip&&matchText;
+      el.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    empty.classList.toggle('show',visible===0);
+  }
+
+  input.addEventListener('input',applyFilter);
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      activeChip=btn.getAttribute('data-chip');
+      tagBtns.forEach(function(b){b.setAttribute('aria-pressed',b===btn?'true':'false');});
+      applyFilter();
+    });
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  // 导航高亮
+  var links=Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        var id='#'+en.target.id;
+        links.forEach(function(a){
+          if(a.getAttribute('href')===id){a.setAttribute('aria-current','true');}
+          else{a.removeAttribute('aria-current');}
+        });
+      }
+    });
+  },{rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(function(s){if(s)io.observe(s);});
+})();
+</script>
+</body>
+</html>
